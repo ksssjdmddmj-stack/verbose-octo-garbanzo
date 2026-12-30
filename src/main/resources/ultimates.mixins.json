@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "dev.ultimates.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["DisplayAccessor", "BlockDisplayAccessor", "ItemDisplayAccessor"],
+  "client": ["CameraMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

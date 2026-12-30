@@ -1,0 +1,76 @@
+{
+ "textures": {
+  "beam_core": "ultimates:item/beam_core",
+  "particle": "ultimates:item/beam_core"
+ },
+ "elements": [
+  {
+   "from": [
+    4,
+    4,
+    -16
+   ],
+   "to": [
+    12,
+    12,
+    32
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#beam_core"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#beam_core"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#beam_core"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#beam_core"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#beam_core"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#beam_core"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "textures": {
+  "dust": "ultimates:item/dust",
+  "particle": "ultimates:item/dust"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    7.9
+   ],
+   "to": [
+    16,
+    16,
+    8.1
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#dust"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#dust"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#dust"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#dust"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#dust"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#dust"
+    }
+   }
+  }
+ ]
+}

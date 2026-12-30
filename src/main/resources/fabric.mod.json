@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "ultimates",
+  "version": "0.1.0",
+  "name": "Ultimates",
+  "description": "World Flip and Storm Dragon",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.ultimates.UltimatesMod"],
+    "client": ["dev.ultimates.client.UltimatesClient"]
+  },
+  "mixins": ["ultimates.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
