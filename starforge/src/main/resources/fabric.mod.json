@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "starforge",
+  "version": "0.1.0",
+  "name": "Starforge Watch",
+  "description": "A watch that turns you into one of four original star creatures",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.starforge.StarforgeMod"],
+    "client": ["dev.starforge.client.StarforgeClient"]
+  },
+  "mixins": ["starforge.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
