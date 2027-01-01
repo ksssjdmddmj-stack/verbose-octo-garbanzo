@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="springlock"
+version="1.0.0"
+displayName="Spring-Lock Suit"
+description='''A wearable suit with eight spring locks. Unlock them to get inside. Keep it dry, or the springs snap and you come back as a husk.'''
+
+[[dependencies.springlock]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.springlock]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"

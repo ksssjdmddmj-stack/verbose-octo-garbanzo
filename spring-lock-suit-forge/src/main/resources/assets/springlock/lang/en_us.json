@@ -1,0 +1,12 @@
+{
+	"item.springlock.spring_lock_helmet": "Spring-Lock Suit Head",
+	"item.springlock.spring_lock_chestplate": "Spring-Lock Suit Body",
+	"item.springlock.spring_lock_leggings": "Spring-Lock Suit Legs",
+	"item.springlock.spring_lock_boots": "Spring-Lock Suit Feet",
+	"item.springlock.husk_helmet": "Sprung Husk Head",
+	"item.springlock.husk_chestplate": "Sprung Husk Body",
+	"item.springlock.husk_leggings": "Sprung Husk Legs",
+	"item.springlock.husk_boots": "Sprung Husk Feet",
+	"key.springlock.menu": "Open spring panel",
+	"key.categories.springlock": "Spring-Lock Suit"
+}
