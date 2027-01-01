@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "voidabilities",
+	"version": "${version}",
+	"name": "Void Abilities",
+	"description": "A Void Scepter with five abilities: Black Hole, Matter Transmutation, Eldritch Metamorphosis, Possession & Callback Ping, and Holographic Illusions.",
+	"authors": ["You"],
+	"license": "MIT",
+	"icon": "assets/voidabilities/textures/item/void_scepter.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.voidabilities.VoidAbilitiesMod"],
+		"client": ["com.voidabilities.VoidAbilitiesClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.10",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
